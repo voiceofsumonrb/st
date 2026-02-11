@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>সেরা লাইব্রেরী | সুমন টেলিকম</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <style>
+        :root { --lib-color: #ff9900; --bg: #000; --card: #111; }
+        body { background: var(--bg); color: #fff; font-family: 'Segoe UI', Arial, sans-serif; text-align: center; margin: 0; padding: 15px; }
+        
+        /* হেডার */
+        .header { padding: 25px 0; border-bottom: 2px solid var(--lib-color); margin-bottom: 20px; }
+        .header h2 { color: var(--lib-color); margin: 0; font-size: 26px; font-weight: bold; }
+        .header p { font-size: 12px; color: #888; margin-top: 5px; }
+
+        .lib-container { max-width: 500px; margin: auto; display: grid; grid-template-columns: 1fr; gap: 12px; padding-bottom: 40px; }
+        
+        /* লাইব্রেরী বাটন স্টাইল */
+        .lib-item {
+            background: var(--card);
+            color: #fff;
+            text-decoration: none;
+            padding: 18px 15px;
+            border-radius: 12px;
+            border: 1px solid #333;
+            display: flex;
+            align-items: center;
+            transition: 0.2s;
+        }
+        .lib-item:active { background: var(--lib-color); color: #000; transform: scale(0.95); }
+        .lib-item i { font-size: 24px; margin-right: 15px; color: var(--lib-color); }
+        .lib-item:active i { color: #000; }
+        
+        .lib-info { text-align: left; }
+        .lib-name { display: block; font-size: 16px; font-weight: bold; }
+        .lib-desc { font-size: 11px; color: #888; margin-top: 2px; }
+        .lib-item:active .lib-desc { color: #333; }
+
+        .section-tag { text-align: left; color: #888; font-size: 13px; margin: 15px 0 5px; border-left: 3px solid var(--lib-color); padding-left: 10px; }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h2><i class="fa-solid fa-book-open"></i> সেরা লাইব্রেরী</h2>
+        <p>বিজ্ঞাপনমুক্ত ডিজিটাল বই পড়ার প্ল্যাটফর্ম</p>
+    </div>
+
+    <div class="lib-container">
+        
+        <div class="section-tag">সরকারি ও একাডেমিক বই</div>
+        <a href="http://www.ebook.gov.bd/" target="_blank" class="lib-item">
+            <i class="fa-solid fa-graduation-cap"></i>
+            <div class="lib-info">
+                <span class="lib-name">সকল পাঠ্যবই (NCTB)</span>
+                <span class="lib-desc">১ম থেকে ১০ম শ্রেণীর সব বই (বিজ্ঞাপন নেই)</span>
+            </div>
+        </a>
+
+        <div class="section-tag">গল্প, উপন্যাস ও কবিতা</div>
+        <a href="https://bn.wikisource.org/" target="_blank" class="lib-item">
+            <i class="fa-solid fa-feather-pointed"></i>
+            <div class="lib-info">
+                <span class="lib-name">বাংলা উইকিসোর্স</span>
+                <span class="lib-desc">হাজারো গল্পের বই ও প্রাচীন সাহিত্য</span>
+            </div>
+        </a>
+
+        <div class="section-tag">আপনার নিজস্ব সংগ্রহ</div>
+        <a href="#" target="_blank" class="lib-item">
+            <i class="fa-solid fa-star"></i>
+            <div class="lib-info">
+                <span class="lib-name">স্পেশাল কালেকশন</span>
+                <span class="lib-desc">সুমন টেলিকমের নিজের আপলোড করা বই</span>
+            </div>
+        </a>
+
+    </div>
+
+    <div style="font-size: 11px; color: #333; margin-top: 20px;">
+        Digital Library Service | Sumon Telecom
+    </div>
+
+</body>
+</html>

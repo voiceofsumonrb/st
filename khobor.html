@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>সেরা সব খবর</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <style>
+        :root { --accent: #00ffcc; --bg: #000; --card: #111; }
+        body { background: var(--bg); color: #fff; font-family: 'Segoe UI', Arial, sans-serif; text-align: center; margin: 0; padding: 15px; }
+        
+        /* হেডার */
+        .header { padding: 25px 0; border-bottom: 2px solid var(--accent); margin-bottom: 20px; }
+        .header h2 { color: var(--accent); margin: 0; font-size: 26px; font-weight: bold; }
+
+        .news-container { max-width: 500px; margin: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; padding-bottom: 40px; }
+        
+        /* নিউজ বাটন স্টাইল */
+        .news-item {
+            background: var(--card);
+            color: #fff;
+            text-decoration: none;
+            padding: 15px 10px;
+            border-radius: 12px;
+            border: 1px solid #222;
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            transition: 0.2s;
+        }
+        .news-item:active { background: var(--accent); color: #000; transform: scale(0.95); }
+        .news-item i { font-size: 20px; margin-right: 12px; color: var(--accent); }
+        .news-item:active i { color: #000; }
+        .news-item span { font-size: 14px; font-weight: 500; }
+
+        /* সেকশন ট্যাগ */
+        .section-tag { width: 100%; grid-column: span 2; text-align: left; color: #888; font-size: 13px; margin: 15px 0 8px; border-left: 3px solid var(--accent); padding-left: 10px; }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h2><i class="fa-solid fa-newspaper"></i> সেরা সব খবর</h2>
+    </div>
+
+    <div class="news-container">
+        
+        <div class="section-tag">জাতীয় সংবাদপত্র</div>
+        <a href="https://www.prothomalo.com/" target="_blank" class="news-item"><i class="fa-solid fa-circle-dot"></i><span>প্রথম আলো</span></a>
+        <a href="https://www.jugantor.com/" target="_blank" class="news-item"><i class="fa-solid fa-circle-dot"></i><span>যুগান্তর</span></a>
+        <a href="https://www.bd-pratidin.com/" target="_blank" class="news-item"><i class="fa-solid fa-circle-dot"></i><span>বিডি প্রতিদিন</span></a>
+        <a href="https://www.kalerkantho.com/" target="_blank" class="news-item"><i class="fa-solid fa-circle-dot"></i><span>কালের কণ্ঠ</span></a>
+
+        <div class="section-tag">টিভি নিউজ</div>
+        <a href="https://www.somoynews.tv/" target="_blank" class="news-item"><i class="fa-solid fa-play-circle"></i><span>সময় নিউজ</span></a>
+        <a href="https://www.jamuna.tv/" target="_blank" class="news-item"><i class="fa-solid fa-play-circle"></i><span>যমুনা টিভি</span></a>
+        <a href="https://www.bbc.com/bengali" target="_blank" class="news-item"><i class="fa-solid fa-globe"></i><span>বিবিসি বাংলা</span></a>
+        <a href="https://www.bdnews24.com/" target="_blank" class="news-item"><i class="fa-solid fa-globe"></i><span>বিডিনিউজ২৪</span></a>
+
+        </div>
+
+    <div style="font-size: 11px; color: #333; margin-top: 20px;">
+        Sumon Telecom Digital News Service
+    </div>
+
+</body>
+</html>
